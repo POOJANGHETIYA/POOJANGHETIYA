@@ -24,7 +24,7 @@ food-services SaaS running across campuses, workplaces and hospitals in India. I
 of that layer: schema, APIs, servers, deploys and the pager.
 
 - Scaled the platform from **1,000 → 20,000+ registered users** with **zero planned outages**
-- Now serving **75,000+ meal checkouts a month** and **85,000+ API hits a day**
+- Now serving **75,000+ meal checkouts a month** and **120,000+ API requests a day**
 - Cut the **AWS bill by ~60%** by fixing logging and static-asset serving, not downgrading instances,
   then moved the platform to Google Cloud (GCP)
 - Moved it to zero-downtime deploys on PM2 cluster mode behind NGINX
